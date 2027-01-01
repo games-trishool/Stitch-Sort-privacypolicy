@@ -1,6 +1,6 @@
 Stitch & Sort · Privacy Policy
 
-Last updated December 31, 2026
+Last updated January 1, 2027
 
 This policy covers Stitch & Sort for Android, a puzzle game by Trishool Apps. You can play without an account. Your puzzle progress stays on your device. When you’re online, Google services can receive information to manage privacy choices and show ads.
 
@@ -14,7 +14,7 @@ Google services and ads
 
 You can choose to watch a rewarded ad for a hint, a tool refill or an extra slot. Full-screen ads may also appear between rounds. You can play puzzles offline. Ad rewards require an available ad.
 
-After the age question, Google’s User Messaging Platform checks which privacy messages and choices apply. It can store privacy signals on your device. When ads are allowed, the game uses Google AdMob to load ads in advance. This means Google can receive a request even if you never choose a rewarded ad.
+When you open the game, Google’s User Messaging Platform checks which privacy messages and choices apply. It can store privacy signals on your device. When ads are allowed, the game uses Google AdMob to load ads in advance. This means Google can receive a request even if you never choose a rewarded ad.
 
 Depending on your device and the applicable restrictions, Google’s services may collect and share the information below. Google uses it to deliver ads, measure app and ad activity, manage privacy choices, monitor performance and prevent fraud.
 
@@ -28,13 +28,13 @@ Depending on your device and the applicable restrictions, Google’s services ma
 
 Google’s Mobile Ads SDK encrypts its transmissions using Transport Layer Security (TLS). For details, see how Google uses information from apps (https://policies.google.com/technologies/partner-sites) and Google’s Privacy Policy (https://policies.google.com/privacy). If you open an advertiser’s website or app, that service has its own privacy practices.
 
-Children’s privacy
+Teen privacy
 
-Children and adults can play. At the start of a new session, the Android game asks for your age in years. You can skip this question and still play the same puzzles. The game checks your answer on the device and discards the number. It does not save it or send it to Google. The game does not ask for a name, birthday or email address. It has no player profiles, chat or public posting. Children can play without providing contact details.
+Stitch & Sort is intended for players aged 13 and older. The game does not ask for your age or date of birth. You can play without giving us your name or email address. There are no player profiles, chats or public posts.
 
-For players under 18 or those who skip the question, we request child-directed ads and tell Google’s privacy messaging service to treat the player as under the age of consent. For adults, Google may present privacy choices depending on the region. We send the applicable age treatment settings to Google and request non-personalized, G-rated ads for everyone. Google can still serve contextual ads and process technical data for functions such as ad delivery, frequency limits, security and fraud prevention.
+We apply Google’s teen ad protections to all players, including adults. We request non-personalized, G-rated ads. Google may display a privacy or consent message depending on the region. Google can still show contextual ads and process technical data to deliver ads, limit how often they appear, maintain security and prevent fraud.
 
-We do not link ad identifiers to saved puzzles or use them to contact children or build behavioral profiles. Children should ask a parent or guardian to contact us for help.
+We do not link ad identifiers to saved puzzles, contact players through those identifiers or use them to build behavioral profiles. Younger players should ask a parent or guardian to contact us for help.
 
 Parents and guardians can contact us to review or request deletion of a child’s information we hold, or to ask us to stop further collection or use. We may need to verify parental authority before responding. Please avoid sending information about a child that we don’t need to handle the request.
 
